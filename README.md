@@ -5,7 +5,7 @@ Results are sensitive to the CPU and system libraries that may be installed in y
 All tests pass in a Ubuntu 24.04 image running in a docker image on an Apple M2.
 
 ```
-apt install -y cmake make libopenblas-dev
+apt install -y cmake make libopenblas-dev wget
 #curl -LsSf https://astral.sh | sh
 wget -qO- https://astral.sh/uv/install.sh | sh
 source $HOME/.local/bin/env
