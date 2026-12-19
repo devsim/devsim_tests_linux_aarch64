@@ -15,10 +15,10 @@ Trial run from a Python 3.15 environment:
 ```
 uv venv venv --python 3.15 --clear
 source ./venv/bin/activate
-uv pip install --target devsim_linux_2.13.0_abi3 devsim-2.13.0-cp39-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl
+uv pip install --target devsim_linux_2.13.1_abi3 devsim-2.13.1-cp39-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl
 uv pip install numpy mpmath scipy
-chmod u+x devsim_linux_2.13.0_abi3/devsim_data/testing/rundifftest.py
-bash travis_tests.sh 2.13.0_abi3
+chmod u+x devsim_linux_2.13.1_abi3/devsim_data/testing/rundifftest.py
+bash travis_tests.sh 2.13.1_abi3
 uv pip freeze > requirements.txt
 ```
 
@@ -26,9 +26,9 @@ Trial run from a Python 3.15t environment:
 ```
 uv venv venvt --python 3.15t --clear
 source ./venvt/bin/activate
-uv pip install --target devsim_linux_2.13.0_abi3t devsim-2.13.0-cp315-abi3t-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl
+uv pip install --target devsim_linux_2.13.1_abi3t devsim-2.13.1-cp315-abi3t-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl
 uv pip install numpy mpmath scipy
-chmod u+x devsim_linux_2.13.0_abi3t/devsim_data/testing/rundifftest.py
-bash travis_tests.sh 2.13.0_abi3t
+chmod u+x devsim_linux_2.13.1_abi3t/devsim_data/testing/rundifftest.py
+bash travis_tests.sh 2.13.1_abi3t
 ```
 See ``docker.sh`` to start an ubuntu environment on a Linux aarch64 or macOS machine.
