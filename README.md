@@ -1,4 +1,4 @@
-Please see ``travis_tests.sh`` for an example of how to setup and run the tests.
+Please see `travis_tests.sh` for an example of how to setup and run the tests.
 
 Results are sensitive to the CPU and system libraries that may be installed in your Linux distribution.
 
@@ -31,4 +31,5 @@ uv pip install numpy mpmath scipy
 chmod u+x devsim_linux_2.13.1_abi3t/devsim_data/testing/rundifftest.py
 bash travis_tests.sh 2.13.1_abi3t
 ```
-See ``docker.sh`` to start an ubuntu environment on a Linux aarch64 or macOS machine.
+
+See `docker.sh` or `container.sh` to start an ubuntu environment on a Linux `aarch64` or macOS machine.
